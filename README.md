@@ -1,10 +1,10 @@
 # napari-window-screenshot
 
-[![License MIT](https://img.shields.io/pypi/l/napari-window-screenshot.svg?color=green)](https://github.com/NL-BioImaging/napari-window-screenshot/raw/main/LICENSE)
+[![License MIT](https://img.shields.io/pypi/l/napari-window-screenshot.svg?color=green)](https://github.com/ccp-volume-em/napari-window-screenshot/raw/main/LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/napari-window-screenshot.svg?color=green)](https://pypi.org/project/napari-window-screenshot)
 [![Python Version](https://img.shields.io/pypi/pyversions/napari-window-screenshot.svg?color=green)](https://python.org)
-[![tests](https://github.com/NL-BioImaging/napari-window-screenshot/workflows/tests/badge.svg)](https://github.com/NL-BioImaging/napari-window-screenshot/actions)
-[![codecov](https://codecov.io/gh/NL-BioImaging/napari-window-screenshot/branch/main/graph/badge.svg)](https://codecov.io/gh/NL-BioImaging/napari-window-screenshot)
+[![tests](https://github.com/ccp-volume-em/napari-window-screenshot/workflows/tests/badge.svg)](https://github.com/ccp-volume-em/napari-window-screenshot/actions)
+[![codecov](https://codecov.io/gh/ccp-volume-em/napari-window-screenshot/branch/main/graph/badge.svg)](https://codecov.io/gh/ccp-volume-em/napari-window-screenshot)
 [![napari hub](https://img.shields.io/endpoint?url=https://api.napari-hub.org/shields/napari-window-screenshot)](https://napari-hub.org/plugins/napari-window-screenshot)
 [![npe2](https://img.shields.io/badge/plugin-npe2-blue?link=https://napari.org/stable/plugins/index.html)](https://napari.org/stable/plugins/index.html)
 [![Copier](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/copier-org/copier/master/img/badge/badge-grayscale-inverted-border-purple.json)](https://github.com/copier-org/copier)
@@ -47,7 +47,7 @@ pip install "napari-window-screenshot[all]"
 To install latest development version:
 
 ```bash
-pip install git+https://github.com/NL-BioImaging/napari-window-screenshot.git
+pip install git+https://github.com/ccp-volume-em/napari-window-screenshot.git
 ```
 
 
@@ -93,7 +93,7 @@ If you encounter any problems, please [file an issue] along with a detailed desc
 [Mozilla Public License 2.0]: https://www.mozilla.org/media/MPL/2.0/index.txt
 [napari-plugin-template]: https://github.com/napari/napari-plugin-template
 
-[file an issue]: https://github.com/NL-BioImaging/napari-window-screenshot/issues
+[file an issue]: https://github.com/ccp-volume-em/napari-window-screenshot/issues
 
 [tox]: https://tox.readthedocs.io/en/latest/
 [pip]: https://pypi.org/project/pip/

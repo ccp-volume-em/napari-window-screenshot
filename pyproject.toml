@@ -52,10 +52,10 @@ dev = [
 napari-window-screenshot = "napari_window_screenshot:napari.yaml"
 
 [project.urls]
-"Bug Tracker" = "https://github.com/NL-BioImaging/napari-window-screenshot/issues"
-"Documentation" = "https://github.com/NL-BioImaging/napari-window-screenshot#README.md"
-"Source Code" = "https://github.com/NL-BioImaging/napari-window-screenshot"
-"User Support" = "https://github.com/NL-BioImaging/napari-window-screenshot/issues"
+"Bug Tracker" = "https://github.com/ccp-volume-em/napari-window-screenshot/issues"
+"Documentation" = "https://github.com/ccp-volume-em/napari-window-screenshot#README.md"
+"Source Code" = "https://github.com/ccp-volume-em/napari-window-screenshot"
+"User Support" = "https://github.com/ccp-volume-em/napari-window-screenshot/issues"
 
 [build-system]
 requires = ["setuptools>=77.0.3", "setuptools_scm"]

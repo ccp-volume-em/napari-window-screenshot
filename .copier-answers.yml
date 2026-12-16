@@ -4,8 +4,8 @@ _src_path: gh:napari/napari-plugin-template
 display_name: Window Screenshot
 email: folterj@gmail.com
 full_name: Joost de Folter
-github_repository_url: https://github.com/NL-BioImaging/napari-window-screenshot
-github_username_or_organization: NL-BioImaging
+github_repository_url: https://github.com/ccp-volume-em/napari-window-screenshot
+github_username_or_organization: ccp-volume-em
 include_reader_plugin: false
 include_sample_data_plugin: false
 include_widget_plugin: false
