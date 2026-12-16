@@ -3,6 +3,12 @@ display_name: Window Screenshot
 # use 'hidden' to remove plugin from napari hub search results
 visibility: public
 # see https://napari.org/stable/plugins/technical_references/manifest.html#fields for valid categories
-# categories: []
+categories: ["Utilities"]
 contributions:
   commands:
+    - id: napari-window-screenshot.save
+      python_name: napari_window_screenshot:save_window_screenshot
+      title: Save window screenshot...
+  menus:
+    napari/file/io_utilities:
+      - command: napari-window-screenshot.save

@@ -6,8 +6,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [
-  {name = "Joost de Folter"},
-  {email = "folterj@gmail.com"},
+  {name = "Joost de Folter", email = "folterj@gmail.com"},
 ]
 classifiers = [
     "Development Status :: 2 - Pre-Alpha",
@@ -29,7 +28,9 @@ requires-python = ">=3.11"
 # or any other Qt bindings directly (e.g. PyQt5, PySide2).
 # See best practices: https://napari.org/stable/plugins/building_a_plugin/best_practices.html
 dependencies = [
+    "napari>=0.6",
     "numpy",
+    "qtpy",
 ]
 
 [project.optional-dependencies]
@@ -40,7 +41,9 @@ all = ["napari[all]"]
 [dependency-groups]
 dev = [
     "tox-uv",
+    "napari[all]",  # the viewer and a Qt backend, to test in a window
     "pytest",  # https://docs.pytest.org/en/latest/contents.html
+    "pytest-qt",
     "pytest-cov",  # https://pytest-cov.readthedocs.io/en/latest/
     "prek",  # fast drop-in replacement for pre-commit
 ]
