@@ -1,6 +1,6 @@
 ---
 name: "\U0001F4DA Documentation"
-about: Report an issue with napari-window-screenshot documentation
+about: Report an issue with hires-window-screenshot documentation
 title: ''
 labels: documentation
 assignees: ''

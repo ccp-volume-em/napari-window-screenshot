@@ -1,11 +1,11 @@
-# napari-window-screenshot
+# hires-window-screenshot
 
-[![License MIT](https://img.shields.io/pypi/l/napari-window-screenshot.svg?color=green)](https://github.com/ccp-volume-em/napari-window-screenshot/raw/main/LICENSE)
-[![PyPI](https://img.shields.io/pypi/v/napari-window-screenshot.svg?color=green)](https://pypi.org/project/napari-window-screenshot)
-[![Python Version](https://img.shields.io/pypi/pyversions/napari-window-screenshot.svg?color=green)](https://python.org)
-[![tests](https://github.com/ccp-volume-em/napari-window-screenshot/workflows/tests/badge.svg)](https://github.com/ccp-volume-em/napari-window-screenshot/actions)
-[![codecov](https://codecov.io/gh/ccp-volume-em/napari-window-screenshot/branch/main/graph/badge.svg)](https://codecov.io/gh/ccp-volume-em/napari-window-screenshot)
-[![napari hub](https://img.shields.io/endpoint?url=https://api.napari-hub.org/shields/napari-window-screenshot)](https://napari-hub.org/plugins/napari-window-screenshot)
+[![License MIT](https://img.shields.io/pypi/l/hires-window-screenshot.svg?color=green)](https://github.com/ccp-volume-em/hires-window-screenshot/raw/main/LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/hires-window-screenshot.svg?color=green)](https://pypi.org/project/hires-window-screenshot)
+[![Python Version](https://img.shields.io/pypi/pyversions/hires-window-screenshot.svg?color=green)](https://python.org)
+[![tests](https://github.com/ccp-volume-em/hires-window-screenshot/workflows/tests/badge.svg)](https://github.com/ccp-volume-em/hires-window-screenshot/actions)
+[![codecov](https://codecov.io/gh/ccp-volume-em/hires-window-screenshot/branch/main/graph/badge.svg)](https://codecov.io/gh/ccp-volume-em/hires-window-screenshot)
+[![napari hub](https://img.shields.io/endpoint?url=https://api.napari-hub.org/shields/hires-window-screenshot)](https://napari-hub.org/plugins/hires-window-screenshot)
 [![npe2](https://img.shields.io/badge/plugin-npe2-blue?link=https://napari.org/stable/plugins/index.html)](https://napari.org/stable/plugins/index.html)
 [![Copier](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/copier-org/copier/master/img/badge/badge-grayscale-inverted-border-purple.json)](https://github.com/copier-org/copier)
 
@@ -31,23 +31,23 @@ https://napari.org/stable/plugins/index.html
 
 ## Installation
 
-You can install `napari-window-screenshot` via [pip]:
+You can install `hires-window-screenshot` via [pip]:
 
 ```bash
-pip install napari-window-screenshot
+pip install hires-window-screenshot
 ```
 
-If napari is not already installed, you can install `napari-window-screenshot` with napari and Qt via:
+If napari is not already installed, you can install `hires-window-screenshot` with napari and Qt via:
 
 ```bash
-pip install "napari-window-screenshot[all]"
+pip install "hires-window-screenshot[all]"
 ```
 
 
 To install latest development version:
 
 ```bash
-pip install git+https://github.com/ccp-volume-em/napari-window-screenshot.git
+pip install git+https://github.com/ccp-volume-em/hires-window-screenshot.git
 ```
 
 
@@ -64,7 +64,7 @@ first. napari's canvas renders at most about 16384 pixels per side.
 From Python, or napari's console:
 
 ```python
-from napari_window_screenshot import window_screenshot
+from hires_window_screenshot import window_screenshot
 
 pixels = window_screenshot(viewer, 'window.png', scale=3)  # also returns the RGBA pixels
 ```
@@ -77,7 +77,7 @@ the coverage at least stays the same before you submit a pull request.
 ## License
 
 Distributed under the terms of the [MIT] license,
-"napari-window-screenshot" is free and open source software
+"hires-window-screenshot" is free and open source software
 
 ## Issues
 
@@ -93,7 +93,7 @@ If you encounter any problems, please [file an issue] along with a detailed desc
 [Mozilla Public License 2.0]: https://www.mozilla.org/media/MPL/2.0/index.txt
 [napari-plugin-template]: https://github.com/napari/napari-plugin-template
 
-[file an issue]: https://github.com/ccp-volume-em/napari-window-screenshot/issues
+[file an issue]: https://github.com/ccp-volume-em/hires-window-screenshot/issues
 
 [tox]: https://tox.readthedocs.io/en/latest/
 [pip]: https://pypi.org/project/pip/

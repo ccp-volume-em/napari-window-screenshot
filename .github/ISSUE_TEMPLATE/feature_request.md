@@ -1,6 +1,6 @@
 ---
 name: "\U0001F680 Feature Request"
-about: Submit a proposal/request for a new napari-window-screenshot feature
+about: Submit a proposal/request for a new hires-window-screenshot feature
 title: ''
 labels: feature
 assignees: ''

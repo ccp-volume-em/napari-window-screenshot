@@ -1,10 +1,10 @@
 # Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
 _commit: v2.3.0
 _src_path: gh:napari/napari-plugin-template
-display_name: Window Screenshot
+display_name: Hi-res Window Screenshot
 email: folterj@gmail.com
 full_name: Joost de Folter
-github_repository_url: https://github.com/ccp-volume-em/napari-window-screenshot
+github_repository_url: https://github.com/ccp-volume-em/hires-window-screenshot
 github_username_or_organization: ccp-volume-em
 include_reader_plugin: false
 include_sample_data_plugin: false
@@ -13,7 +13,7 @@ include_writer_plugin: false
 install_dependabot: true
 install_precommit: true
 license: MIT
-module_name: napari_window_screenshot
-plugin_name: napari-window-screenshot
+module_name: hires_window_screenshot
+plugin_name: hires-window-screenshot
 short_description: Save the whole napari window, its panels included, at a higher
     resolution than the screen's

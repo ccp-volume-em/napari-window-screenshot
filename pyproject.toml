@@ -1,5 +1,5 @@
 [project]
-name = "napari-window-screenshot"
+name = "hires-window-screenshot"
 dynamic = ["version"]
 description = "Save the whole napari window, its panels included, at a higher resolution than the screen's"
 readme = "README.md"
@@ -35,7 +35,7 @@ dependencies = [
 
 [project.optional-dependencies]
 # Allow easily installation with the full, default napari installation
-# (including Qt backend) using napari-window-screenshot[all].
+# (including Qt backend) using hires-window-screenshot[all].
 all = ["napari[all]"]
 
 [dependency-groups]
@@ -49,13 +49,13 @@ dev = [
 ]
 
 [project.entry-points."napari.manifest"]
-napari-window-screenshot = "napari_window_screenshot:napari.yaml"
+hires-window-screenshot = "hires_window_screenshot:napari.yaml"
 
 [project.urls]
-"Bug Tracker" = "https://github.com/ccp-volume-em/napari-window-screenshot/issues"
-"Documentation" = "https://github.com/ccp-volume-em/napari-window-screenshot#README.md"
-"Source Code" = "https://github.com/ccp-volume-em/napari-window-screenshot"
-"User Support" = "https://github.com/ccp-volume-em/napari-window-screenshot/issues"
+"Bug Tracker" = "https://github.com/ccp-volume-em/hires-window-screenshot/issues"
+"Documentation" = "https://github.com/ccp-volume-em/hires-window-screenshot#README.md"
+"Source Code" = "https://github.com/ccp-volume-em/hires-window-screenshot"
+"User Support" = "https://github.com/ccp-volume-em/hires-window-screenshot/issues"
 
 [build-system]
 requires = ["setuptools>=77.0.3", "setuptools_scm"]
@@ -71,7 +71,7 @@ where = ["src"]
 "*" = ["*.yaml"]
 
 [tool.setuptools_scm]
-write_to = "src/napari_window_screenshot/_version.py"
+write_to = "src/hires_window_screenshot/_version.py"
 fallback_version = "0.0.1+nogit"
 
 [tool.pytest.ini_options]

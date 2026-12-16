@@ -2,8 +2,8 @@ import numpy as np
 from qtpy.QtGui import QImage
 from qtpy.QtWidgets import QFileDialog, QInputDialog
 
-from napari_window_screenshot import _command, window_screenshot
-from napari_window_screenshot._screenshot import (
+from hires_window_screenshot import _command, window_screenshot
+from hires_window_screenshot._screenshot import (
     canvas_widget,
     image_array,
     main_window,
@@ -74,12 +74,12 @@ def test_save_window_screenshot(
     from napari._app_model import get_app_model
 
     app = get_app_model()
-    assert 'napari-window-screenshot.save' in [
+    assert 'hires-window-screenshot.save' in [
         item.command.id
         for item in app.menus.get_menu('napari/file/io_utilities')
         if hasattr(item, 'command')
     ]
-    app.commands.execute_command('napari-window-screenshot.save').result()
+    app.commands.execute_command('hires-window-screenshot.save').result()
 
     path = tmp_path / 'window.png'
     image = QImage(str(path))

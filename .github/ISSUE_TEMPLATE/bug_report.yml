@@ -1,5 +1,5 @@
 name: "\U0001F41B Bug Report"
-description: Report a bug encountered while using napari-window-screenshot
+description: Report a bug encountered while using hires-window-screenshot
 labels:
   - "bug"
 
