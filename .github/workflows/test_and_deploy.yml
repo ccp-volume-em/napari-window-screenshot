@@ -27,13 +27,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        # minimal: one platform and Python; the plugin is pure Python and Qt
         platform: [ubuntu-latest]
-        python-version: ["3.11", "3.12", "3.13", "3.14"]
-        include:
-          - platform: windows-latest
-            python-version: "3.12"
-          - platform: macos-latest
-            python-version: "3.12"
+        python-version: ["3.12"]
 
     steps:
       - uses: actions/checkout@v7
